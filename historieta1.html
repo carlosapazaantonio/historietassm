@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Viaje del Río - Guardianes de San Mateo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="carrusel-header">
+            <button class="btn-volver" onclick="volverAGaleria()">← Volver</button>
+            <h2 class="titulo-historieta">El Viaje del Río - San Mateo de Huanchor</h2>
+            <div class="indicador-paginas"><span id="pagina-actual">1</span> / 10</div>
+        </div>
+
+        <div class="carrusel-contenedor">
+            <img id="imagen-carrusel" src="/placeholder.svg" alt="Imagen de la historieta" class="imagen-carrusel">
+        </div>
+
+        <div class="controles-carrusel">
+            <button class="btn-nav btn-anterior" onclick="imagenAnterior()">← Anterior</button>
+            <div class="indicador-visual">
+                <div id="barra-progreso" class="barra-progreso"></div>
+            </div>
+            <button class="btn-nav btn-siguiente" onclick="imagenSiguiente()">Siguiente →</button>
+        </div>
+
+        <div class="info-carrusel">
+            <p id="info-texto">Haz clic en "Siguiente" para leer la historieta</p>
+        </div>
+    </div>
+
+    <script src="datos.js"></script>
+    <script src="carrusel.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            inicializarCarrusel(1);
+        });
+    </script>
+</body>
+</html>
